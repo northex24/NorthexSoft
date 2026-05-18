@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-label="NorthexSoft logo">
+  <title>NorthexSoft</title>
+  <defs>
+    <linearGradient id="aurora" x1="8%" y1="100%" x2="92%" y2="0%">
+      <stop offset="0%"  stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="hexEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"  stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="softGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"  stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#F472B6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Mark -->
+  <g transform="translate(20 20) scale(0.667)">
+    <polygon points="120,18 208,69 208,171 120,222 32,171 32,69"
+             fill="none" stroke="url(#hexEdge)" stroke-width="6" stroke-linejoin="round"/>
+    <g fill="none" stroke="url(#aurora)" stroke-width="22"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 66 168 L 66 78"/>
+      <path d="M 66 78  L 174 168"/>
+      <path d="M 174 168 L 174 78"/>
+    </g>
+    <circle cx="174" cy="52" r="14" fill="url(#starGlow)"/>
+    <path d="M 174 44 L 176 50 L 182 52 L 176 54 L 174 60 L 172 54 L 166 52 L 172 50 Z"
+          fill="#FFFFFF"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="200" y="125"
+        font-family="'Inter','Helvetica Neue','SF Pro Display',system-ui,sans-serif"
+        font-size="78" font-weight="700" letter-spacing="-2.5">
+    <tspan fill="#0B0F2D">Northex</tspan><tspan fill="url(#softGrad)">Soft</tspan>
+  </text>
+  <text x="202" y="160"
+        font-family="'Inter','Helvetica Neue','SF Pro Text',system-ui,sans-serif"
+        font-size="16" font-weight="500" letter-spacing="6" fill="#5B6478">
+    SOFTWARE · POINTED NORTH
+  </text>
+</svg>

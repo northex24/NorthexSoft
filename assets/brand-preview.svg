@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="NorthexSoft brand preview">
+  <title>NorthexSoft — brand preview</title>
+  <defs>
+    <linearGradient id="aurora" x1="8%" y1="100%" x2="92%" y2="0%">
+      <stop offset="0%"  stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="hexEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"  stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="softGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"  stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#F472B6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="darkBg" cx="35%" cy="40%" r="70%">
+      <stop offset="0%"  stop-color="#1E2A6B"/>
+      <stop offset="100%" stop-color="#070A1F"/>
+    </radialGradient>
+    <radialGradient id="auroraGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Reusable mark -->
+    <symbol id="mark" viewBox="0 0 240 240">
+      <polygon points="120,18 208,69 208,171 120,222 32,171 32,69"
+               fill="none" stroke="url(#hexEdge)" stroke-width="4" stroke-linejoin="round"/>
+      <g fill="none" stroke="url(#aurora)" stroke-width="22"
+         stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 66 168 L 66 78"/>
+        <path d="M 66 78  L 174 168"/>
+        <path d="M 174 168 L 174 78"/>
+      </g>
+      <circle cx="174" cy="52" r="14" fill="url(#starGlow)"/>
+      <path d="M 174 44 L 176 50 L 182 52 L 176 54 L 174 60 L 172 54 L 166 52 L 172 50 Z"
+            fill="#FFFFFF"/>
+    </symbol>
+
+    <symbol id="markMono" viewBox="0 0 240 240">
+      <polygon points="120,18 208,69 208,171 120,222 32,171 32,69"
+               fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+      <g fill="none" stroke="currentColor" stroke-width="22"
+         stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 66 168 L 66 78"/>
+        <path d="M 66 78  L 174 168"/>
+        <path d="M 174 168 L 174 78"/>
+      </g>
+      <path d="M 174 44 L 176 50 L 182 52 L 176 54 L 174 60 L 172 54 L 166 52 L 172 50 Z"
+            fill="currentColor"/>
+    </symbol>
+  </defs>
+
+  <!-- LEFT PANEL: dark stage -->
+  <rect x="0" y="0" width="600" height="800" fill="url(#darkBg)"/>
+  <circle cx="300" cy="360" r="260" fill="url(#auroraGlow)"/>
+  <use href="#mark" x="120" y="180" width="360" height="360"/>
+
+  <text x="300" y="640" text-anchor="middle"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="14" font-weight="600" letter-spacing="6" fill="#8B93B8">
+    PRIMARY MARK
+  </text>
+  <text x="300" y="690" text-anchor="middle"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="34" font-weight="700" letter-spacing="-1" fill="#F4F6FF">
+    Northex<tspan fill="url(#softGrad)">Soft</tspan>
+  </text>
+  <text x="300" y="722" text-anchor="middle"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="13" font-weight="500" letter-spacing="5" fill="#6F779B">
+    SOFTWARE · POINTED NORTH
+  </text>
+
+  <!-- RIGHT PANEL: light spec -->
+  <rect x="600" y="0" width="600" height="800" fill="#F8F5F0"/>
+
+  <text x="640" y="90"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="12" font-weight="700" letter-spacing="4" fill="#8A8275">
+    BRAND SYSTEM · v1
+  </text>
+  <text x="640" y="150"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="56" font-weight="800" letter-spacing="-2" fill="#0B0F2D">
+    Northex<tspan fill="url(#softGrad)">Soft</tspan>
+  </text>
+  <text x="640" y="186"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="16" font-weight="500" letter-spacing="-0.2" fill="#5B6478">
+    A compass-marked hex. Software, pointed north.
+  </text>
+
+  <!-- Palette -->
+  <text x="640" y="260"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="12" font-weight="700" letter-spacing="4" fill="#8A8275">
+    PALETTE
+  </text>
+  <g font-family="'Inter','Helvetica Neue',system-ui,sans-serif" font-size="12" fill="#0B0F2D">
+    <g transform="translate(640 280)">
+      <rect width="100" height="100" rx="14" fill="#06B6D4"/>
+      <text x="0" y="120" font-weight="700">Aurora Cyan</text>
+      <text x="0" y="138" fill="#5B6478" font-weight="500">#06B6D4</text>
+    </g>
+    <g transform="translate(752 280)">
+      <rect width="100" height="100" rx="14" fill="#8B5CF6"/>
+      <text x="0" y="120" font-weight="700">Vector Violet</text>
+      <text x="0" y="138" fill="#5B6478" font-weight="500">#8B5CF6</text>
+    </g>
+    <g transform="translate(864 280)">
+      <rect width="100" height="100" rx="14" fill="#F472B6"/>
+      <text x="0" y="120" font-weight="700">Polar Pink</text>
+      <text x="0" y="138" fill="#5B6478" font-weight="500">#F472B6</text>
+    </g>
+    <g transform="translate(976 280)">
+      <rect width="100" height="100" rx="14" fill="#0B0F2D"/>
+      <text x="0" y="120" font-weight="700">Deep Ink</text>
+      <text x="0" y="138" fill="#5B6478" font-weight="500">#0B0F2D</text>
+    </g>
+    <g transform="translate(1088 280)">
+      <rect width="80" height="100" rx="14" fill="#F8F5F0" stroke="#E5E0D5" stroke-width="1"/>
+      <text x="0" y="120" font-weight="700">Bone</text>
+      <text x="0" y="138" fill="#5B6478" font-weight="500">#F8F5F0</text>
+    </g>
+  </g>
+
+  <!-- Variants -->
+  <text x="640" y="490"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="12" font-weight="700" letter-spacing="4" fill="#8A8275">
+    VARIANTS
+  </text>
+
+  <g transform="translate(640 510)">
+    <rect width="140" height="140" rx="18" fill="#F8F5F0" stroke="#E5E0D5" stroke-width="1"/>
+    <use href="#mark" x="10" y="10" width="120" height="120"/>
+    <text x="0" y="162" font-family="'Inter',system-ui,sans-serif" font-size="11"
+          font-weight="600" letter-spacing="2" fill="#8A8275">FULL COLOR</text>
+  </g>
+
+  <g transform="translate(800 510)" color="#0B0F2D">
+    <rect width="140" height="140" rx="18" fill="#F8F5F0" stroke="#E5E0D5" stroke-width="1"/>
+    <use href="#markMono" x="10" y="10" width="120" height="120"/>
+    <text x="0" y="162" font-family="'Inter',system-ui,sans-serif" font-size="11"
+          font-weight="600" letter-spacing="2" fill="#8A8275">MONO · DARK</text>
+  </g>
+
+  <g transform="translate(960 510)" color="#F8F5F0">
+    <rect width="140" height="140" rx="18" fill="#0B0F2D"/>
+    <use href="#markMono" x="10" y="10" width="120" height="120"/>
+    <text x="0" y="162" font-family="'Inter',system-ui,sans-serif" font-size="11"
+          font-weight="600" letter-spacing="2" fill="#8A8275">MONO · LIGHT</text>
+  </g>
+
+  <!-- Tagline footer -->
+  <text x="640" y="752"
+        font-family="'Inter','Helvetica Neue',system-ui,sans-serif"
+        font-size="12" font-weight="600" letter-spacing="2" fill="#8A8275">
+    North · Hex · N · Soft  —  one mark, four meanings.
+  </text>
+</svg>
